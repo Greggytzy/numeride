@@ -1,0 +1,35 @@
+{
+    "name": "Numeride",
+    "short_name": "Numeride",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "An offline railway adventure for learning mathematics.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "assets/icons/logo.png",
+            "sizes": "1254x1254",
+            "type": "image/png"
+        },
+        {
+            "src": "assets/icons/logo.png",
+            "sizes": "1254x1254",
+            "type": "image/png"
+        },
+        {
+            "src": "assets/icons/logo.png",
+            "sizes": "1254x1254",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "assets/icons/logo.png",
+            "sizes": "1254x1254",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

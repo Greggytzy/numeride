@@ -1,0 +1,45 @@
+name: numeride
+description: "An offline railway adventure for learning Grade 3 mathematics."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.2.0
+  material_ui: ^1.1.0
+  audioplayers: ^6.5.1
+  video_player: ^2.14.1
+  flutter_tts: 4.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/curriculum.json
+    - assets/reference/
+    - icons/
+    - assets/videos/
+    - assets/audio/
+  fonts:
+    - family: Fredoka
+      fonts:
+        - asset: assets/fonts/fredoka-400.woff
+          weight: 400
+        - asset: assets/fonts/fredoka-600.woff
+          weight: 600
+        - asset: assets/fonts/fredoka-700.woff
+          weight: 700
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/nunito-700.woff
+          weight: 700
+        - asset: assets/fonts/nunito-800.woff
+          weight: 800
